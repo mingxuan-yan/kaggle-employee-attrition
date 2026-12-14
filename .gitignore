@@ -1,0 +1,28 @@
+# Local data and outputs
+data/
+runs/
+artifacts/
+*.csv
+!results/metrics.csv
+*.parquet
+*.zip
+*.npz
+*.npy
+*.pt
+*.pkl
+*.joblib
+*.log
+# Environment and local config
+.env*
+.venv*/
+.kaggle/
+kaggle.json
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store

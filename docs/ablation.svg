@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" role="img" aria-labelledby="title desc">
+<title id="title">Feature ablation: change in ROC AUC by validation fold</title>
+<desc id="desc">Compared with the raw baseline, decimal features plus hierarchical encoding improve all five folds.</desc>
+<rect width="920" height="350" rx="14" fill="#f5f8fa"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#152d43">
+<text x="34" y="39" font-size="22" font-weight="700">Feature ablation · change in ROC AUC</text>
+<text x="34" y="66" font-size="15" fill="#456278">Decimal features + hierarchical encoding vs. raw inputs  /  LightGBM, 2,000 trees</text>
+<path d="M34 86H886" stroke="#ccdae3"/>
+<path d="M146 106V291" stroke="#c7d5dd" stroke-dasharray="4 3"/><text x="146" y="319" font-size="14" text-anchor="middle" fill="#456278">0.0000</text>
+<path d="M324 106V291" stroke="#c7d5dd" stroke-dasharray="4 3"/><text x="324" y="319" font-size="14" text-anchor="middle" fill="#456278">0.0002</text>
+<path d="M502 106V291" stroke="#c7d5dd" stroke-dasharray="4 3"/><text x="502" y="319" font-size="14" text-anchor="middle" fill="#456278">0.0004</text>
+<path d="M680 106V291" stroke="#c7d5dd" stroke-dasharray="4 3"/><text x="680" y="319" font-size="14" text-anchor="middle" fill="#456278">0.0006</text>
+<text x="35" y="124" font-size="17">Fold 0</text><rect x="146" y="110" width="196.12" height="16" rx="4" fill="#087f79"/><text x="357.12" y="123" font-size="16" font-weight="600">+0.00022036</text>
+<text x="35" y="163" font-size="17">Fold 1</text><rect x="146" y="149" width="531.52" height="16" rx="4" fill="#087f79"/><text x="692.52" y="162" font-size="16" font-weight="600">+0.00059721</text>
+<text x="35" y="202" font-size="17">Fold 2</text><rect x="146" y="188" width="148.29" height="16" rx="4" fill="#087f79"/><text x="309.28999999999996" y="201" font-size="16" font-weight="600">+0.00016662</text>
+<text x="35" y="241" font-size="17">Fold 3</text><rect x="146" y="227" width="266.92" height="16" rx="4" fill="#087f79"/><text x="427.92" y="240" font-size="16" font-weight="600">+0.00029991</text>
+<text x="35" y="280" font-size="17">Fold 4</text><rect x="146" y="266" width="256.12" height="16" rx="4" fill="#087f79"/><text x="417.12" y="279" font-size="16" font-weight="600">+0.00028778</text>
+<text x="886" y="38" text-anchor="end" font-size="22" font-weight="700" fill="#087f79">+0.00031351</text><text x="886" y="65" text-anchor="end" font-size="14" fill="#456278">Pooled OOF</text></g></svg>
